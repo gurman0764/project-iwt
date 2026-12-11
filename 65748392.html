@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DEALSONWHEELS</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    html { scroll-behavior: smooth; }
+    body { background-color: #f4f6f9; }
+    .hero {
+      background-color: #212529;
+      color: white;
+      padding: 60px 0;
+      text-align: center;
+    }
+    .hero span { color: #ffc107; }
+    .card img { height: 200px; object-fit: cover; }
+    .price { color: #198754; font-weight: bold; font-size: 20px; }
+
+    /* Thank-you message: hidden until the form is submitted (URL ends with #thanks) */
+    #thanks { display: none; }
+    #thanks:target { display: block; }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">DEALS<span class="text-warning">ON</span>WHEELS</a>
+      <span class="navbar-text text-white">Welcome, <b>Guest</b></span>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <h1>Find Your <span>Dream Car</span></h1>
+    <p class="lead">Best Indian cars at the best prices</p>
+  </div>
+
+  <div class="container my-5">
+    <h2 class="text-center mb-4">Our Cars</h2>
+    <div class="row g-4">
+
+      <div class="col-md-4 col-sm-6">
+        <div class="card shadow-sm h-100">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwyHwSzS8sd_smxXHl-P4YeyeXFjwndBi1cw6ylGsYTw&s=10" class="card-img-top" alt="Maruti Suzuki Swift">
+          <div class="card-body">
+            <h5 class="card-title">Maruti Suzuki Swift</h5>
+            <p class="card-text text-muted">Fuel: Petrol/CNG</p>
+            <p class="price">₹6.46 Lakh</p>
+            <a href="#enquiry" class="btn btn-dark w-100">Enquire Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6">
+        <div class="card shadow-sm h-100">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdR-oWp3-qeFimUC9CpxbZj-yZWkdTQcyy6WehfxTPfQ&s=10" class="card-img-top" alt="Tata Punch">
+          <div class="card-body">
+            <h5 class="card-title">Tata Punch</h5>
+            <p class="card-text text-muted">Fuel: Petrol/CNG</p>
+            <p class="price">₹5.80 Lakh</p>
+            <a href="#enquiry" class="btn btn-dark w-100">Enquire Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6">
+        <div class="card shadow-sm h-100">
+          <img src="https://stimg.cardekho.com/images/carexteriorimages/630x420/Tata/Nexon/11115/1779101151711/front-left-side-47.jpg" class="card-img-top" alt="Tata Nexon">
+          <div class="card-body">
+            <h5 class="card-title">Tata Nexon</h5>
+            <p class="card-text text-muted">Fuel: Petrol/Diesel</p>
+            <p class="price">₹7.45 Lakh</p>
+            <a href="#enquiry" class="btn btn-dark w-100">Enquire Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6">
+        <div class="card shadow-sm h-100">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnN6utT8SBLf3JtJargPJc10HO8lSGGjncMZaBWp7brA&s=10" class="card-img-top" alt="Hyundai Venue">
+          <div class="card-body">
+            <h5 class="card-title">Hyundai Venue</h5>
+            <p class="card-text text-muted">Fuel: Petrol/Diesel</p>
+            <p class="price">₹7.99 Lakh</p>
+            <a href="#enquiry" class="btn btn-dark w-100">Enquire Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6">
+        <div class="card shadow-sm h-100">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqI1yFV_TOi8-62bMnc-43WtLuSR50LnV7T52c36XfoQ&s=10" class="card-img-top" alt="Hyundai Creta">
+          <div class="card-body">
+            <h5 class="card-title">Hyundai Creta</h5>
+            <p class="card-text text-muted">Fuel: Petrol/Diesel</p>
+            <p class="price">₹10.91 Lakh</p>
+            <a href="#enquiry" class="btn btn-dark w-100">Enquire Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6">
+        <div class="card shadow-sm h-100">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmxsMwXqrVu2Ibd9TNK5_PMoe-pHRbLqHvISu6BM6CJw&s=10" class="card-img-top" alt="Mahindra Thar">
+          <div class="card-body">
+            <h5 class="card-title">Mahindra Thar</h5>
+            <p class="card-text text-muted">Fuel: Petrol/Diesel</p>
+            <p class="price">₹10.32 Lakh</p>
+            <a href="#enquiry" class="btn btn-dark w-100">Enquire Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6">
+        <div class="card shadow-sm h-100">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmv9-ohi6mTI29aeyB0Bv5QReV8tnYz5vlSwzev1pqSg&s=10" class="card-img-top" alt="Kia Seltos">
+          <div class="card-body">
+            <h5 class="card-title">Kia Seltos</h5>
+            <p class="card-text text-muted">Fuel: Petrol/Diesel</p>
+            <p class="price">₹10.99 Lakh</p>
+            <a href="#enquiry" class="btn btn-dark w-100">Enquire Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6">
+        <div class="card shadow-sm h-100">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIIa51dpup8GDxupimlYgkXoLxaUXro-6ek0NRkw8-5w&s=10" class="card-img-top" alt="Honda City">
+          <div class="card-body">
+            <h5 class="card-title">Honda City</h5>
+            <p class="card-text text-muted">Fuel: Petrol/Hybrid</p>
+            <p class="price">₹12.00 Lakh</p>
+            <a href="#enquiry" class="btn btn-dark w-100">Enquire Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6">
+        <div class="card shadow-sm h-100">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQA_z80Xdp4H9r1Y4fDbRxD3HUDrkdfvCaJSaE7oYLcOQ&s=10" class="card-img-top" alt="Toyota Fortuner">
+          <div class="card-body">
+            <h5 class="card-title">Toyota Fortuner</h5>
+            <p class="card-text text-muted">Fuel: Petrol/Diesel</p>
+            <p class="price">₹34.76 Lakh</p>
+            <a href="#enquiry" class="btn btn-dark w-100">Enquire Now</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="container mb-5" id="enquiry">
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+
+        <!-- Thank-you message (shown only after submitting the form) -->
+        <div id="thanks" class="alert alert-success text-center">
+          <b>Thank you!</b> We will call you soon.
+        </div>
+
+        <div class="card shadow-sm">
+          <div class="card-header bg-dark text-white">
+            <h5 class="mb-0">Enquire About a Car</h5>
+          </div>
+
+          <!-- method="get" + action="#thanks" avoids the 405 error and shows the message above -->
+          <form class="card-body" action="#thanks" method="get">
+            <label class="form-label" for="userName">Your Name</label>
+            <input type="text" id="userName" name="name" class="form-control mb-3" placeholder="Enter your name" required>
+
+            <label class="form-label" for="userPhone">Mobile Number</label>
+            <input type="tel" id="userPhone" name="phone" class="form-control mb-3" maxlength="10"
+                   pattern="[0-9]{10}" title="Please enter a valid 10 digit mobile number" placeholder="10 digit number" required>
+
+            <label class="form-label" for="carChoice">Car</label>
+            <select id="carChoice" name="car" class="form-select mb-3" required>
+              <option value="" selected disabled>Select a car</option>
+              <option>Maruti Suzuki Swift</option>
+              <option>Tata Punch</option>
+              <option>Tata Nexon</option>
+              <option>Hyundai Venue</option>
+              <option>Hyundai Creta</option>
+              <option>Mahindra Thar</option>
+              <option>Kia Seltos</option>
+              <option>Honda City</option>
+              <option>Toyota Fortuner</option>
+            </select>
+
+            <button type="submit" class="btn btn-warning w-100">Request a Call Back</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-dark text-white text-center py-3">
+    <p class="mb-0">© 2026 DEALSONWHEELS | Prices are approximate ex-showroom prices</p>
+  </footer>
+
+</body>
+</html>
